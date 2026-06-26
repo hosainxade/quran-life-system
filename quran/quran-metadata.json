@@ -1,0 +1,690 @@
+{
+  "total_surahs": 114,
+  "total_verses": 6236,
+  "surahs": [
+    {
+      "number": 1,
+      "english_name": "Al-Faatiha",
+      "arabic_name": "الفاتحة",
+      "verse_count": 7
+    },
+    {
+      "number": 2,
+      "english_name": "Al-Baqara",
+      "arabic_name": "البقرة",
+      "verse_count": 286
+    },
+    {
+      "number": 3,
+      "english_name": "Aal-i-Imraan",
+      "arabic_name": "آل عمران",
+      "verse_count": 200
+    },
+    {
+      "number": 4,
+      "english_name": "An-Nisaa",
+      "arabic_name": "النساء",
+      "verse_count": 176
+    },
+    {
+      "number": 5,
+      "english_name": "Al-Maaida",
+      "arabic_name": "المائدة",
+      "verse_count": 120
+    },
+    {
+      "number": 6,
+      "english_name": "Al-An'aam",
+      "arabic_name": "الأنعام",
+      "verse_count": 165
+    },
+    {
+      "number": 7,
+      "english_name": "Al-A'raaf",
+      "arabic_name": "الأعراف",
+      "verse_count": 206
+    },
+    {
+      "number": 8,
+      "english_name": "Al-Anfaal",
+      "arabic_name": "الأنفال",
+      "verse_count": 75
+    },
+    {
+      "number": 9,
+      "english_name": "At-Tawba",
+      "arabic_name": "التوبة",
+      "verse_count": 129
+    },
+    {
+      "number": 10,
+      "english_name": "Yunus",
+      "arabic_name": "يونس",
+      "verse_count": 109
+    },
+    {
+      "number": 11,
+      "english_name": "Hud",
+      "arabic_name": "هود",
+      "verse_count": 123
+    },
+    {
+      "number": 12,
+      "english_name": "Yusuf",
+      "arabic_name": "يوسف",
+      "verse_count": 111
+    },
+    {
+      "number": 13,
+      "english_name": "Ar-Ra'd",
+      "arabic_name": "الرعد",
+      "verse_count": 43
+    },
+    {
+      "number": 14,
+      "english_name": "Ibrahim",
+      "arabic_name": "إبراهيم",
+      "verse_count": 52
+    },
+    {
+      "number": 15,
+      "english_name": "Al-Hijr",
+      "arabic_name": "الحجر",
+      "verse_count": 99
+    },
+    {
+      "number": 16,
+      "english_name": "An-Nahl",
+      "arabic_name": "النحل",
+      "verse_count": 128
+    },
+    {
+      "number": 17,
+      "english_name": "Al-Israa",
+      "arabic_name": "الإسراء",
+      "verse_count": 111
+    },
+    {
+      "number": 18,
+      "english_name": "Al-Kahf",
+      "arabic_name": "الكهف",
+      "verse_count": 110
+    },
+    {
+      "number": 19,
+      "english_name": "Maryam",
+      "arabic_name": "مريم",
+      "verse_count": 98
+    },
+    {
+      "number": 20,
+      "english_name": "Taa-Haa",
+      "arabic_name": "طه",
+      "verse_count": 135
+    },
+    {
+      "number": 21,
+      "english_name": "Al-Anbiyaa",
+      "arabic_name": "الأنبياء",
+      "verse_count": 112
+    },
+    {
+      "number": 22,
+      "english_name": "Al-Hajj",
+      "arabic_name": "الحج",
+      "verse_count": 78
+    },
+    {
+      "number": 23,
+      "english_name": "Al-Muminoon",
+      "arabic_name": "المؤمنون",
+      "verse_count": 118
+    },
+    {
+      "number": 24,
+      "english_name": "An-Noor",
+      "arabic_name": "النور",
+      "verse_count": 64
+    },
+    {
+      "number": 25,
+      "english_name": "Al-Furqaan",
+      "arabic_name": "الفرقان",
+      "verse_count": 77
+    },
+    {
+      "number": 26,
+      "english_name": "Ash-Shu'araa",
+      "arabic_name": "الشعراء",
+      "verse_count": 227
+    },
+    {
+      "number": 27,
+      "english_name": "An-Naml",
+      "arabic_name": "النمل",
+      "verse_count": 93
+    },
+    {
+      "number": 28,
+      "english_name": "Al-Qasas",
+      "arabic_name": "القصص",
+      "verse_count": 88
+    },
+    {
+      "number": 29,
+      "english_name": "Al-Ankaboot",
+      "arabic_name": "العنكبوت",
+      "verse_count": 69
+    },
+    {
+      "number": 30,
+      "english_name": "Ar-Room",
+      "arabic_name": "الروم",
+      "verse_count": 60
+    },
+    {
+      "number": 31,
+      "english_name": "Luqman",
+      "arabic_name": "لقمان",
+      "verse_count": 34
+    },
+    {
+      "number": 32,
+      "english_name": "As-Sajda",
+      "arabic_name": "السجدة",
+      "verse_count": 30
+    },
+    {
+      "number": 33,
+      "english_name": "Al-Ahzaab",
+      "arabic_name": "الأحزاب",
+      "verse_count": 73
+    },
+    {
+      "number": 34,
+      "english_name": "Saba",
+      "arabic_name": "سبأ",
+      "verse_count": 54
+    },
+    {
+      "number": 35,
+      "english_name": "Faatir",
+      "arabic_name": "فاطر",
+      "verse_count": 45
+    },
+    {
+      "number": 36,
+      "english_name": "Yaseen",
+      "arabic_name": "يس",
+      "verse_count": 83
+    },
+    {
+      "number": 37,
+      "english_name": "As-Saaffaat",
+      "arabic_name": "الصافات",
+      "verse_count": 182
+    },
+    {
+      "number": 38,
+      "english_name": "Saad",
+      "arabic_name": "ص",
+      "verse_count": 88
+    },
+    {
+      "number": 39,
+      "english_name": "Az-Zumar",
+      "arabic_name": "الزمر",
+      "verse_count": 75
+    },
+    {
+      "number": 40,
+      "english_name": "Ghafir",
+      "arabic_name": "غافر",
+      "verse_count": 85
+    },
+    {
+      "number": 41,
+      "english_name": "Fussilat",
+      "arabic_name": "فصلت",
+      "verse_count": 54
+    },
+    {
+      "number": 42,
+      "english_name": "Ash-Shura",
+      "arabic_name": "الشورى",
+      "verse_count": 53
+    },
+    {
+      "number": 43,
+      "english_name": "Az-Zukhruf",
+      "arabic_name": "الزخرف",
+      "verse_count": 89
+    },
+    {
+      "number": 44,
+      "english_name": "Ad-Dukhaan",
+      "arabic_name": "الدخان",
+      "verse_count": 59
+    },
+    {
+      "number": 45,
+      "english_name": "Al-Jaathiya",
+      "arabic_name": "الجاثية",
+      "verse_count": 37
+    },
+    {
+      "number": 46,
+      "english_name": "Al-Ahqaf",
+      "arabic_name": "الأحقاف",
+      "verse_count": 35
+    },
+    {
+      "number": 47,
+      "english_name": "Muhammad",
+      "arabic_name": "محمد",
+      "verse_count": 38
+    },
+    {
+      "number": 48,
+      "english_name": "Al-Fath",
+      "arabic_name": "الفتح",
+      "verse_count": 29
+    },
+    {
+      "number": 49,
+      "english_name": "Al-Hujuraat",
+      "arabic_name": "الحجرات",
+      "verse_count": 18
+    },
+    {
+      "number": 50,
+      "english_name": "Qaaf",
+      "arabic_name": "ق",
+      "verse_count": 45
+    },
+    {
+      "number": 51,
+      "english_name": "Adh-Dhaariyat",
+      "arabic_name": "الذاريات",
+      "verse_count": 60
+    },
+    {
+      "number": 52,
+      "english_name": "At-Tur",
+      "arabic_name": "الطور",
+      "verse_count": 49
+    },
+    {
+      "number": 53,
+      "english_name": "An-Najm",
+      "arabic_name": "النجم",
+      "verse_count": 62
+    },
+    {
+      "number": 54,
+      "english_name": "Al-Qamar",
+      "arabic_name": "القمر",
+      "verse_count": 55
+    },
+    {
+      "number": 55,
+      "english_name": "Ar-Rahmaan",
+      "arabic_name": "الرحمن",
+      "verse_count": 78
+    },
+    {
+      "number": 56,
+      "english_name": "Al-Waaqia",
+      "arabic_name": "الواقعة",
+      "verse_count": 96
+    },
+    {
+      "number": 57,
+      "english_name": "Al-Hadid",
+      "arabic_name": "الحديد",
+      "verse_count": 29
+    },
+    {
+      "number": 58,
+      "english_name": "Al-Mujaadila",
+      "arabic_name": "المجادلة",
+      "verse_count": 22
+    },
+    {
+      "number": 59,
+      "english_name": "Al-Hashr",
+      "arabic_name": "الحشر",
+      "verse_count": 24
+    },
+    {
+      "number": 60,
+      "english_name": "Al-Mumtahana",
+      "arabic_name": "الممتحنة",
+      "verse_count": 13
+    },
+    {
+      "number": 61,
+      "english_name": "As-Saff",
+      "arabic_name": "الصف",
+      "verse_count": 14
+    },
+    {
+      "number": 62,
+      "english_name": "Al-Jumu'a",
+      "arabic_name": "الجمعة",
+      "verse_count": 11
+    },
+    {
+      "number": 63,
+      "english_name": "Al-Munaafiqoon",
+      "arabic_name": "المنافقون",
+      "verse_count": 11
+    },
+    {
+      "number": 64,
+      "english_name": "At-Taghaabun",
+      "arabic_name": "التغابن",
+      "verse_count": 18
+    },
+    {
+      "number": 65,
+      "english_name": "At-Talaaq",
+      "arabic_name": "الطلاق",
+      "verse_count": 12
+    },
+    {
+      "number": 66,
+      "english_name": "At-Tahrim",
+      "arabic_name": "التحريم",
+      "verse_count": 12
+    },
+    {
+      "number": 67,
+      "english_name": "Al-Mulk",
+      "arabic_name": "الملك",
+      "verse_count": 30
+    },
+    {
+      "number": 68,
+      "english_name": "Al-Qalam",
+      "arabic_name": "القلم",
+      "verse_count": 52
+    },
+    {
+      "number": 69,
+      "english_name": "Al-Haaqqa",
+      "arabic_name": "الحاقة",
+      "verse_count": 52
+    },
+    {
+      "number": 70,
+      "english_name": "Al-Ma'aarij",
+      "arabic_name": "المعارج",
+      "verse_count": 44
+    },
+    {
+      "number": 71,
+      "english_name": "Nooh",
+      "arabic_name": "نوح",
+      "verse_count": 28
+    },
+    {
+      "number": 72,
+      "english_name": "Al-Jinn",
+      "arabic_name": "الجن",
+      "verse_count": 28
+    },
+    {
+      "number": 73,
+      "english_name": "Al-Muzzammil",
+      "arabic_name": "المزمل",
+      "verse_count": 20
+    },
+    {
+      "number": 74,
+      "english_name": "Al-Muddaththir",
+      "arabic_name": "المدثر",
+      "verse_count": 56
+    },
+    {
+      "number": 75,
+      "english_name": "Al-Qiyaama",
+      "arabic_name": "القيامة",
+      "verse_count": 40
+    },
+    {
+      "number": 76,
+      "english_name": "Al-Insaan",
+      "arabic_name": "الإنسان",
+      "verse_count": 31
+    },
+    {
+      "number": 77,
+      "english_name": "Al-Mursalaat",
+      "arabic_name": "المرسلات",
+      "verse_count": 50
+    },
+    {
+      "number": 78,
+      "english_name": "An-Naba",
+      "arabic_name": "النبأ",
+      "verse_count": 40
+    },
+    {
+      "number": 79,
+      "english_name": "An-Naazi'aat",
+      "arabic_name": "النازعات",
+      "verse_count": 46
+    },
+    {
+      "number": 80,
+      "english_name": "Abasa",
+      "arabic_name": "عبس",
+      "verse_count": 42
+    },
+    {
+      "number": 81,
+      "english_name": "At-Takwir",
+      "arabic_name": "التكوير",
+      "verse_count": 29
+    },
+    {
+      "number": 82,
+      "english_name": "Al-Infitaar",
+      "arabic_name": "الانفطار",
+      "verse_count": 19
+    },
+    {
+      "number": 83,
+      "english_name": "Al-Mutaffifin",
+      "arabic_name": "المطففين",
+      "verse_count": 36
+    },
+    {
+      "number": 84,
+      "english_name": "Al-Inshiqaaq",
+      "arabic_name": "الانشقاق",
+      "verse_count": 25
+    },
+    {
+      "number": 85,
+      "english_name": "Al-Burooj",
+      "arabic_name": "البروج",
+      "verse_count": 22
+    },
+    {
+      "number": 86,
+      "english_name": "At-Taariq",
+      "arabic_name": "الطارق",
+      "verse_count": 17
+    },
+    {
+      "number": 87,
+      "english_name": "Al-A'laa",
+      "arabic_name": "الأعلى",
+      "verse_count": 19
+    },
+    {
+      "number": 88,
+      "english_name": "Al-Ghaashiya",
+      "arabic_name": "الغاشية",
+      "verse_count": 26
+    },
+    {
+      "number": 89,
+      "english_name": "Al-Fajr",
+      "arabic_name": "الفجر",
+      "verse_count": 30
+    },
+    {
+      "number": 90,
+      "english_name": "Al-Balad",
+      "arabic_name": "البلد",
+      "verse_count": 20
+    },
+    {
+      "number": 91,
+      "english_name": "Ash-Shams",
+      "arabic_name": "الشمس",
+      "verse_count": 15
+    },
+    {
+      "number": 92,
+      "english_name": "Al-Lail",
+      "arabic_name": "الليل",
+      "verse_count": 21
+    },
+    {
+      "number": 93,
+      "english_name": "Ad-Dhuhaa",
+      "arabic_name": "الضحى",
+      "verse_count": 11
+    },
+    {
+      "number": 94,
+      "english_name": "Ash-Sharh",
+      "arabic_name": "الشرح",
+      "verse_count": 8
+    },
+    {
+      "number": 95,
+      "english_name": "At-Tin",
+      "arabic_name": "التين",
+      "verse_count": 8
+    },
+    {
+      "number": 96,
+      "english_name": "Al-Alaq",
+      "arabic_name": "العلق",
+      "verse_count": 19
+    },
+    {
+      "number": 97,
+      "english_name": "Al-Qadr",
+      "arabic_name": "القدر",
+      "verse_count": 5
+    },
+    {
+      "number": 98,
+      "english_name": "Al-Bayyina",
+      "arabic_name": "البينة",
+      "verse_count": 8
+    },
+    {
+      "number": 99,
+      "english_name": "Az-Zalzala",
+      "arabic_name": "الزلزلة",
+      "verse_count": 8
+    },
+    {
+      "number": 100,
+      "english_name": "Al-Aadiyaat",
+      "arabic_name": "العاديات",
+      "verse_count": 11
+    },
+    {
+      "number": 101,
+      "english_name": "Al-Qaari'a",
+      "arabic_name": "القارعة",
+      "verse_count": 11
+    },
+    {
+      "number": 102,
+      "english_name": "At-Takaathur",
+      "arabic_name": "التكاثر",
+      "verse_count": 8
+    },
+    {
+      "number": 103,
+      "english_name": "Al-Asr",
+      "arabic_name": "العصر",
+      "verse_count": 3
+    },
+    {
+      "number": 104,
+      "english_name": "Al-Humaza",
+      "arabic_name": "الهمزة",
+      "verse_count": 9
+    },
+    {
+      "number": 105,
+      "english_name": "Al-Fil",
+      "arabic_name": "الفيل",
+      "verse_count": 5
+    },
+    {
+      "number": 106,
+      "english_name": "Quraish",
+      "arabic_name": "قريش",
+      "verse_count": 4
+    },
+    {
+      "number": 107,
+      "english_name": "Al-Maa'un",
+      "arabic_name": "الماعون",
+      "verse_count": 7
+    },
+    {
+      "number": 108,
+      "english_name": "Al-Kawthar",
+      "arabic_name": "الكوثر",
+      "verse_count": 3
+    },
+    {
+      "number": 109,
+      "english_name": "Al-Kaafiroon",
+      "arabic_name": "الكافرون",
+      "verse_count": 6
+    },
+    {
+      "number": 110,
+      "english_name": "An-Nasr",
+      "arabic_name": "النصر",
+      "verse_count": 3
+    },
+    {
+      "number": 111,
+      "english_name": "Al-Masad",
+      "arabic_name": "المسد",
+      "verse_count": 5
+    },
+    {
+      "number": 112,
+      "english_name": "Al-Ikhlaas",
+      "arabic_name": "الإخلاص",
+      "verse_count": 4
+    },
+    {
+      "number": 113,
+      "english_name": "Al-Falaq",
+      "arabic_name": "الفلق",
+      "verse_count": 5
+    },
+    {
+      "number": 114,
+      "english_name": "An-Naas",
+      "arabic_name": "الناس",
+      "verse_count": 6
+    }
+  ]
+}
